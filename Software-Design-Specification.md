@@ -61,9 +61,9 @@ The document will specify our:
 
 | Priority  | Risk Code | Prob | Description | Possible Impact | Mitigation Plan / Contingency Plan | Owner |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1  | d1  | d1  | d1  | d1  | d1  | d1  |
-| 2  | d2  | d2  | d2  | d2  | d1  | d1  |
-| 3  | d3  | d3  | d3  | d3  | d1  | d1  |
-| 4  | d4  | d4  | d4  | d4  | d1  | d1  |
-| 5  | d5  | d5  | d5  | d5  | d1  | d1  |
-| 6  | d6  | d6  | d6  | d6  | d1  | d1  |
+| 1  | 1  | 30%  | d1  | d1  | d1  | d1  |
+| 2  | 2  | 20%  | d2  | d2  | d1  | d1  |
+| 3  | 2  | 50%  | Competing with implementation on existing site that developed and maintained at Wix.com | d3  | d1  | d1  |
+| 4  | 3  | 40%  | d4  | d4  | d1  | d1  |
+| 5  | 3  | 60%  | d5  | d5  | d1  | d1  |
+| 6  | 4  | 70%  | d6  | d6  | d1  | d1  |
