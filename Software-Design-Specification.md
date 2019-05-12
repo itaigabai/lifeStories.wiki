@@ -28,10 +28,12 @@ The document will specify our:
 * 
 
 ## Use Cases
-* 
-* 
-* 
-* 
+### Use Case Table
+
+| Use Case  | Description |
+| ------------- | ------------- |
+| 1  | d1  |
+| 2  | d2  |
 
 ## Class diagrams
 * 
