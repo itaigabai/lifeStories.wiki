@@ -4,11 +4,11 @@ The purpose of SDS is to understand our system better.
 The document will specify our:
 1. [Goals](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#goals)
 2. [Design decisions](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#design-decisions)
-3. [Use Cases]
-4. [Class diagrams]
-5. [App Wireframes]
-6. [System's architecture]
-7. [Risk analysis]
+3. [Use Cases](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#use-cases)
+4. [Class diagrams](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#class-diagrams)
+5. [App Wireframes](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#App-Wireframes)
+6. [System's architecture](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#System's-architecture)
+7. [Risk analysis](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#Risk-analysis)
 
 ***
 
