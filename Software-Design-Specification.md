@@ -7,7 +7,7 @@ The document will specify our:
 3. [Use Cases](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#use-cases)
 4. [Class diagrams](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#class-diagrams)
 5. [App Wireframes](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#App-Wireframes)
-6. [System's architecture]https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification#systems-architecture
+6. [System's architecture](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification#systems-architecture)
 7. [Risk analysis](https://github.com/itaigabai/lifeStories/wiki/Software-Design-Specification/#Risk-analysis)
 
 ***
