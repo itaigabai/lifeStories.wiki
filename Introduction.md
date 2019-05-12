@@ -1,7 +1,7 @@
 # Introduction
-1. [Who is the organization?](https://github.com/itaigabai/lifeStories/wiki/Introduction/_edit#who-is-the-organization)
-2. [What problem are we solves?](https://github.com/itaigabai/lifeStories/wiki/Introduction/_edit#what-problem-are-we-solves)
-3. [Who are the users?](https://github.com/itaigabai/lifeStories/wiki/Introduction/_edit#who-are-the-users)
+1. [Who is the organization?](https://github.com/itaigabai/lifeStories/wiki/Introduction/#who-is-the-organization)
+2. [What problem are we solves?](https://github.com/itaigabai/lifeStories/wiki/Introduction/#what-problem-are-we-solves)
+3. [Who are the users?](https://github.com/itaigabai/lifeStories/wiki/Introduction/#who-are-the-users)
 
 
 
