@@ -58,7 +58,12 @@ The document will specify our:
 * 
 
 ## Risk analysis
-* 
-* 
-* 
-* 
+
+| Priority  | Risk Code | Prob | Description | Possible Impact | Mitigation Plan / Contingency Plan | Owner |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1  | d1  | d1  | d1  | d1  | d1  | d1  |
+| 2  | d2  | d2  | d2  | d2  | d1  | d1  |
+| 3  | d3  | d3  | d3  | d3  | d1  | d1  |
+| 4  | d4  | d4  | d4  | d4  | d1  | d1  |
+| 5  | d5  | d5  | d5  | d5  | d1  | d1  |
+| 6  | d6  | d6  | d6  | d6  | d1  | d1  |
