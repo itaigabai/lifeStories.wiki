@@ -13,10 +13,13 @@ The document will specify our:
 ***
 
 ## Goals
-* 
-* 
-* 
-* 
+
+* Ensure our program specification is correct and catch design bugs early.
+* Order the application structure to simplify the code that would be written.
+* Assure the software design modularity.
+* Showing the internal architecture planned for the application.
+* Help us to divide the job to the team members.
+
 
 ## Design decisions
 * 
