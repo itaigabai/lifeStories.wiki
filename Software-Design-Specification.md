@@ -18,7 +18,7 @@ The document will specify our:
 * Order the application structure to simplify the code that would be written.
 * Assure the software design modularity.
 * Showing the internal architecture planned for the application.
-* Help us to divide the job to the team members.
+* Help us divide the job to the team members.
 
 
 ## Design decisions
