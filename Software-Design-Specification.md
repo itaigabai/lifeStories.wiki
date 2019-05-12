@@ -28,12 +28,16 @@ The document will specify our:
 * 
 
 ## Use Cases
+
+### Use Case Diagram
+![a](https://user-images.githubusercontent.com/26512473/57577222-2c078300-747b-11e9-9011-819c81c4622d.jpg)
 ### Use Case Table
 
 | Use Case  | Description |
 | ------------- | ------------- |
 | 1  | d1  |
 | 2  | d2  |
+
 
 ## Class diagrams
 * 
