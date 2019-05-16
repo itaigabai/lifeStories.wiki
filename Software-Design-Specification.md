@@ -70,3 +70,4 @@ Our main goal is implement a platform on Wix which will help Sipurei Haim charit
 
 ## Risk analysis
 
+![a](https://user-images.githubusercontent.com/26512473/57817330-878d8580-7787-11e9-999e-4d21650c5b38.png)
