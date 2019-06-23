@@ -65,6 +65,8 @@ Our main goal is implement a platform on Wix which will help Sipurei Haim charit
 
 * A dynamic page which will show each tree separately.
 
+![a](https://user-images.githubusercontent.com/26512473/59979559-2c567a80-95f2-11e9-9ff1-77547bd2857d.jpg)
+
 
 ## Risk analysis
 
