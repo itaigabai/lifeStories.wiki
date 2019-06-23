@@ -39,7 +39,7 @@ Our main goal is implement a platform on Wix which will help Sipurei Haim charit
 ## Use Cases
 
 ### Use Case Diagram
-![a](https://user-images.githubusercontent.com/26512473/57577222-2c078300-747b-11e9-9011-819c81c4622d.jpg)
+![a](https://user-images.githubusercontent.com/26512473/59979488-4a6fab00-95f1-11e9-95da-ba3720f83259.jpg)
 
 ### Use Case Table
 
