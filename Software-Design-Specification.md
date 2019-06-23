@@ -43,8 +43,7 @@ Our main goal is implement a platform on Wix which will help Sipurei Haim charit
 
 ### Use Case Table
 
-| Use Case  | Description |
-| ------------- | ------------- |
+| Use Case - Description |
 ![a](https://user-images.githubusercontent.com/26512473/59979531-cd910100-95f1-11e9-9402-2bc2a6917718.png)
 
 
