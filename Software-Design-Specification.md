@@ -45,7 +45,7 @@ Our main goal is implement a platform on Wix which will help Sipurei Haim charit
 
 | Use Case  | Description |
 | ------------- | ------------- |
-![a](https://user-images.githubusercontent.com/26512473/59979488-4a6fab00-95f1-11e9-95da-ba3720f83259.jpg)
+![a](https://user-images.githubusercontent.com/26512473/59979531-cd910100-95f1-11e9-9402-2bc2a6917718.png)
 
 
 ## Modules 
