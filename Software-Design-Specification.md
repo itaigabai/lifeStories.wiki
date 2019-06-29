@@ -46,6 +46,10 @@ Our main goal is implement a platform on Wix which will help Sipurei Haim charit
 | Use Case - Description |
 ![a](https://user-images.githubusercontent.com/26512473/59979531-cd910100-95f1-11e9-9402-2bc2a6917718.png)
 
+### Software Design Diagrams
+##Class Diagram
+
+![a](https://user-images.githubusercontent.com/26512473/60389437-99be4b80-9ac9-11e9-8853-cd9fee16f76c.PNG)
 
 ## Modules 
 * There will be a Module for Person which will describe the person's:
